@@ -64,8 +64,8 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('/orders', [OrderController::class, 'index'])->name('orders.index');
     Route::get('/orders/{order}', [OrderController::class, 'show'])->name('orders.show');
     Route::get('/orders/{order}/track', [OrderController::class, 'track'])->name('orders.track');
-    Route::get('/checkout', [OrderController::class, 'checkout'])->name('orders.checkout');
-    Route::post('/orders', [OrderController::class, 'store'])->name('orders.store');
+    Route::get('/checkout', [OrderController::class, 'checkout'])->name('orders.checkout')->middleware(\App\Http\Middleware\EnsureShopIsOpen::class);
+    Route::post('/orders', [OrderController::class, 'store'])->name('orders.store')->middleware(\App\Http\Middleware\EnsureShopIsOpen::class);
     Route::post('/orders/{order}/upload-payment', [OrderController::class, 'uploadPaymentProof'])->name('orders.uploadPayment');
     Route::post('/orders/{order}/confirm-delivery', [OrderController::class, 'confirmDelivery'])->name('orders.confirmDelivery');
     
@@ -89,6 +89,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
     
     // Protected admin routes
     Route::middleware('admin')->group(function () {
+        Route::get('/shop-closure', [\App\Http\Controllers\Admin\ShopClosureController::class, 'index'])->name('shop-closure.index');
+        Route::post('/shop-closure', [\App\Http\Controllers\Admin\ShopClosureController::class, 'update'])->name('shop-closure.update');
         // Dashboard
         Route::get('/dashboard', [AdminController::class, 'dashboard'])->name('dashboard');
         

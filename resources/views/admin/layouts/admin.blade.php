@@ -704,6 +704,10 @@
                             <i class="fas fa-cog sidebar-group-icon"></i>
                             <span class="sidebar-group-title">Settings</span>
                         </div>
+                        <a href="{{ route('admin.shop-closure.index') }}" class="sidebar-nav-link {{ request()->routeIs('admin.shop-closure.*') ? 'active' : '' }}">
+                            <i class="fas fa-store sidebar-nav-icon"></i>
+                            <span>Status Toko</span>
+                        </a>
                         <a href="{{ route('admin.profile.edit') }}" class="sidebar-nav-link {{ request()->routeIs('admin.profile.*') ? 'active' : '' }}">
                             <i class="fas fa-user-cog sidebar-nav-icon"></i>
                             <span>Profile & Password</span>

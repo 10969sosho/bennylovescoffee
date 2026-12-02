@@ -29,8 +29,8 @@ Route::middleware('auth:sanctum')->group(function () {
     // Order API routes
     Route::get('/orders', [ApiOrderController::class, 'index']);
     Route::get('/orders/{order}', [ApiOrderController::class, 'show']);
-    Route::get('/checkout', [ApiOrderController::class, 'checkout']);
-    Route::post('/orders', [ApiOrderController::class, 'store']);
+    Route::get('/checkout', [ApiOrderController::class, 'checkout'])->middleware(\App\Http\Middleware\EnsureShopIsOpen::class);
+    Route::post('/orders', [ApiOrderController::class, 'store'])->middleware(\App\Http\Middleware\EnsureShopIsOpen::class);
 });
 
 // Admin API routes (require superadmin role)
