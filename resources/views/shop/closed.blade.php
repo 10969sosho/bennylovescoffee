@@ -1,15 +1,35 @@
 <!doctype html>
 <html lang="id">
 <head>
-    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4efe8">
-    <title>Toko Sedang Libur — Benny Loves Coffee</title><link rel="icon" href="{{ asset('favicon.ico') }}">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f7f0e7">
+    <title>Toko Sedang Libur — Benny Loves Coffee</title>
+    <link rel="icon" href="{{ asset('favicon.ico') }}">
     <style>
-        :root{color-scheme:light;--ink:#29231e;--muted:#6f675f;--line:#e5ddd2;--paper:#f4efe8;--card:#fffdf9;--coffee:#633f2d;--coffee-dark:#432c22;--gold:#c98d4b}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:Inter,"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-direction:column}.top{width:min(1120px,100%);margin:0 auto;padding:24px clamp(20px,5vw,64px);display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:650;letter-spacing:.01em}.brand img{width:42px;height:42px;object-fit:contain}.brand span{font-size:15px}.eyebrow{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}main{flex:1;display:grid;place-items:center;padding:12px 20px 64px}.card{width:min(100%,960px);min-height:500px;display:grid;grid-template-columns:1fr .88fr;overflow:hidden;border:1px solid var(--line);border-radius:28px;background:var(--card);box-shadow:0 18px 55px rgba(59,42,29,.07)}.copy{align-self:center;padding:clamp(30px,6vw,76px)}.status{display:inline-flex;align-items:center;gap:9px;border:1px solid #ead8c3;background:#f8efe3;border-radius:99px;padding:8px 12px;color:#65462e;font-size:12px;font-weight:650}.status i{width:8px;height:8px;border-radius:50%;background:var(--gold)}h1{max-width:480px;margin:22px 0 14px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,5.2vw,62px);font-weight:500;line-height:1.04;letter-spacing:-.035em}.bodycopy{max-width:440px;color:var(--muted);font-size:16px;line-height:1.75;margin:0}.note{margin:24px 0 0;padding-left:14px;border-left:2px solid #d7b58f;color:#75695d;font-size:13px;line-height:1.6}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:0 19px;border:1px solid var(--coffee-dark);border-radius:10px;background:var(--coffee-dark);color:white;text-decoration:none;font-size:14px;font-weight:600;transition:background .18s,border-color .18s}.button:hover{background:var(--coffee);border-color:var(--coffee)}.button.secondary{background:transparent;color:var(--coffee-dark);border-color:var(--line)}.button.secondary:hover{background:#f7f1e9}.scene{position:relative;min-height:360px;display:grid;place-items:center;overflow:hidden;background:#e8ded0}.scene:before{content:"";position:absolute;width:350px;height:350px;border:1px solid rgba(99,63,45,.16);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}.scene:after{content:"";position:absolute;width:255px;height:255px;border:1px solid rgba(99,63,45,.12);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}.cup{position:relative;z-index:1;width:min(74%,330px);filter:drop-shadow(0 24px 18px rgba(65,45,31,.16))}.caption{position:absolute;z-index:2;bottom:26px;left:0;right:0;text-align:center;color:#654d3d;font:italic 15px Georgia,serif;letter-spacing:.02em}footer{padding:0 20px 22px;text-align:center;color:#8b8177;font-size:12px}@media(max-width:720px){.top{padding-top:18px;padding-bottom:18px}.top .eyebrow{display:none}main{padding:8px 14px 38px}.card{grid-template-columns:1fr;min-height:0;border-radius:21px}.scene{grid-row:1;min-height:230px}.scene:before{width:230px;height:230px}.scene:after{width:174px;height:174px}.cup{width:190px}.caption{bottom:14px;font-size:13px}.copy{padding:28px 24px 30px}h1{margin-top:18px;font-size:43px}.bodycopy{font-size:15px}.actions{margin-top:24px}.button{flex:1 1 145px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+        *{box-sizing:border-box}
+        html,body{margin:0;min-height:100%;background:#f7f0e7}
+        body{font-family:Arial,sans-serif}
+        .closure-page{position:relative;width:min(100%,1586px);margin:0 auto;line-height:0}
+        .closure-art{display:block;width:100%;height:auto}
+        .closure-link{position:absolute;top:76.9%;height:max(5.7%,44px);transform:translateY(-50%);z-index:1;border-radius:999px;background:transparent;touch-action:manipulation;-webkit-tap-highlight-color:rgba(100,58,28,.16)}
+        .closure-link:hover{background:rgba(100,58,28,.08)}
+        .closure-link:focus-visible{outline:3px solid #60391f;outline-offset:3px;background:rgba(255,255,255,.2)}
+        .closure-home{left:15.1%;width:15.1%}
+        .closure-products{left:31.7%;width:12%}
+        @media(max-width:600px){
+            .closure-page{width:100%}
+            .closure-home{left:14.7%;width:16.2%}
+            .closure-products{left:31.3%;width:12.8%}
+        }
+        @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
     </style>
 </head>
 <body>
-<header class="top"><a class="brand" href="{{ route('home') }}"><img src="{{ asset('images/logo.png') }}" alt=""><span>Benny Loves Coffee</span></a><span class="eyebrow">A small pause, brewed with care</span></header>
-<main><section class="card" aria-labelledby="closed-title"><div class="copy"><span class="status"><i aria-hidden="true"></i> Toko sedang libur</span><h1 id="closed-title">Kami sedang beristirahat sejenak</h1><p class="bodycopy">Maaf, checkout belum tersedia saat ini. Keranjang Anda tetap tersimpan, dan Anda bisa kembali berbelanja setelah toko buka kembali.</p><p class="note">Terima kasih sudah mampir. Sampai jumpa lagi untuk seduhan berikutnya.</p><div class="actions"><a class="button" href="{{ route('home') }}">Kembali ke beranda</a><a class="button secondary" href="{{ route('products.index') }}">Lihat produk</a></div></div><div class="scene" aria-hidden="true"><svg class="cup" viewBox="0 0 360 330" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="177" cy="282" rx="118" ry="18" fill="#8A684F" fill-opacity=".18"/><path d="M93 144h169l-14 93c-2 15-15 26-30 26h-81c-15 0-28-11-30-26l-14-93Z" fill="#FFF9F1" stroke="#79563E" stroke-width="7"/><path d="M262 160h24c22 0 36 16 34 36-2 20-17 33-39 33h-25" stroke="#79563E" stroke-width="11" stroke-linecap="round"/><path d="M103 151h149l-7 47c-2 11-11 19-22 19h-91c-11 0-20-8-22-19l-7-47Z" fill="#754A31"/><path d="M125 120c-9-13 9-18 0-31m49 31c-9-13 9-18 0-31m49 31c-9-13 9-18 0-31" stroke="#A87952" stroke-width="7" stroke-linecap="round"/><path d="M74 276c31 16 151 18 205-1" stroke="#79563E" stroke-width="7" stroke-linecap="round"/><ellipse cx="177" cy="144" rx="84" ry="15" fill="#5B3928" stroke="#79563E" stroke-width="6"/><path d="M171 138c-13-14-8-25 5-32 12 10 15 20 5 32-3 4-7 5-10 0Z" fill="#D3A675"/></svg><span class="caption">We'll be back soon</span></div></section></main>
-<footer>Benny Loves Coffee · Terima kasih atas pengertiannya</footer>
+    <main class="closure-page" aria-label="Informasi toko sedang libur">
+        <img class="closure-art" src="{{ asset('images/shop-closed.png') }}" alt="Toko sedang libur untuk sementara waktu. Terima kasih atas pengertiannya, sampai jumpa lagi. Kembali ke beranda atau lihat produk.">
+        <a class="closure-link closure-home" href="{{ route('home') }}" aria-label="Kembali ke beranda"></a>
+        <a class="closure-link closure-products" href="{{ route('products.index') }}" aria-label="Lihat produk"></a>
+    </main>
 </body>
 </html>
